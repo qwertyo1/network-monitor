@@ -1,0 +1,16 @@
+[Unit]
+Description=Home Network Quality Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/network-monitor
+EnvironmentFile=%h/network-monitor/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -m netmon
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

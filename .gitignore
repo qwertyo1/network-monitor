@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.deploy.local
+data/
+out/
+*.db
+*.db-wal
+*.db-shm
+*.png
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
